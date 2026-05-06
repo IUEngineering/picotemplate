@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PCB Modules") (type "KiCad") (uri "/home/iustenko/Documents/EE/CERNBOX_kicadlibraries/CernLib/SchLib/PCB Modules.kicad_sym") (options "") (descr ""))
+)
